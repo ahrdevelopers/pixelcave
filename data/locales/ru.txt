@@ -1,0 +1,841 @@
+#speed
+Скорость
+
+#power
+Атака
+
+#defence
+Защита
+
+#maxHp
+Здоровье
+
+#hp
+Здоровье
+
+#lookDistSelfOnly
+Зрение
+
+#Language
+Язык
+
+#Inventory
+Инвентарь
+
+#Menu
+Меню
+
+
+#Level
+Уровень
+
+#Expirience
+Опыт
+
+#Floor
+Этаж
+
+#Game Speed
+Скорость игры
+
+#Battle Speed
+Скорость боя
+
+#slower
+медленнее
+
+#faster
+быстрее
+
+#New game
+Новая Игра
+
+#New Game Prompt
+Вы уверены что хотите начать новую игру? Текущая игра будет потеряна.
+
+#Yes
+Да
+
+#No
+Нет
+
+#miss
+промах
+
+#You Die!
+Вы Мертвы!
+
+#poisoned
+отравлен
+
+#Too heavy
+Слишком тяжело
+
+#Timer disabled
+Таймер остановлен
+
+#paralized
+парализован
+
+#crit
+крит
+
+#invisible
+невидим
+
+#Level reached!
+Уровень % достигнут!
+
+#no place for
+некуда положить
+
+#Regeneration
+регенерация
+
+#Accelerated
+ускорение
+
+#Mad
+безумие
+
+#Drink
+Выпить
+
+#Drop
+Положить
+
+#Throw
+Метнуть
+
+#set fast slot:
+задать быстрый слот:
+
+#for you
+для вас
+
+#Read
+Прочитать
+
+
+#Guediarra
+Гудиарра
+
+#Potionello
+Зельенелло
+
+#Activate 5 sec
+Активировать на 5 секунд
+
+#Activate 10 sec
+Активировать на 10 секунд
+
+#Plant
+Посадить
+
+#DRINK PROMPT
+Вы уверены что хотите выпить
+
+#Yes i know
+Да я знаю что делаю
+
+#Equip
+Одеть
+
+#Unequip
+Снять
+
+#defeated!
+повержен!
+
+#Entrance is locked.
+Вход закрыт.
+
+#Ok
+Ок
+
+#You reached level
+Вы достигли уровня %
+
+#CHOOSE_SKILL
+Выберите одну из двух способностей для улучшения:
+
+#skillAttack
+Атака +1
+
+#skillAttack_D
+Увеличивает урон наносимый врагам
+
+#skillDefence
+Защита +1
+
+#skillDefence_D
+СНижает получаемый урон
+
+#skillHP
+Здоровье +5
+
+#skillHP_D
+Увеличивает максимальный уровень здоровья героя
+
+#skillVision
+Зрение +1
+
+#skillVision_D
+Увеличивает обзор героя
+
+#skillInventory
+Инвентарь +5
+
+#skillInventory_D
+Увеличивает рюкзак на 5 клеток
+
+#skillSpear
+Метание копья +1
+
+#skillSpear_D
+Позволяет убивать врагов метая в них копья
+
+#burnt
+горелый
+
+#level:
+уровень:
+
+
+#wood
+Дерево
+
+#iron
+Железо
+
+#gold
+Золото
+
+#emerald
+Изумруд
+
+#ruby
+Рубин
+
+#obsidian
+Обсидиант
+
+#ground_stone
+Каменный Грунт
+
+#brick
+Кирпич
+
+#swamp
+Болото
+
+#clay
+Глина
+
+#gravy
+Гравий
+
+#water1
+Вода
+
+#grass
+Трава
+
+#fogtoxic
+Токсичный газ
+
+#fog
+Туман
+
+#glass
+Стекло
+
+#flesh
+Плоть
+
+#cinder
+Зола
+
+#stem
+Стебель
+
+#fur
+Мех
+
+#squama
+Чешуя
+
+#meat
+Мясо
+
+#cotton
+Хлопок
+
+#silver
+Серебро
+
+#platinum
+Платина
+
+#bronze
+Бронза
+
+#copper
+Медь
+
+#rustyIron
+Ржавое железо
+
+#garnet
+Гранат
+
+#beam
+Удар
+
+#chitin
+Хитин
+
+#poisonedFlesh
+Отравленная плоть
+
+#opal
+Опал
+
+#amber
+Янтарь
+
+#invisibility
+Невидимость
+
+#paper
+Бумага
+
+#ink
+Чернила
+
+#leather
+Кожа
+
+#CHOOSE_TO_THROW
+Укажите куда бросить
+
+#Sword
+Меч
+
+#Long Sword
+Длинный меч
+
+#CHANCETOCRIT
+% шанс критической атаки
+
+#Broad Sword
+Широкий меч
+
+#Spear
+Копье
+
+#Shuriken
+Сюрикен
+
+#Simple Ring
+Простое кольцо
+
+#Armor
+Броня
+
+#Shield
+Щит
+
+#Boots
+Ботинки
+
+#Pants
+Штаны
+
+#Helmet
+Шлем
+
+#Amulet
+Амулет
+
+#Scroll of Expirience
+Свиток опыта
+
+#INCHEROLEVEL
+Увеличивает уровень героя на 1
+
+#Scroll of Teleportation
+Свиток телепортации
+
+#TELEPORTHERO
+Телепортирует героя в случайное место
+
+#Scroll of Fire
+Свиток огня
+
+#Burn all visible enemy
+Воспламеняет всех видимых врагов
+
+#Scroll of Madness
+Свиток безумия
+
+#MADSCROLLDESC
+Все видимые враги начинают атаковать ближнее существо
+
+#Scroll of Dreams
+Свиток снов
+
+#Lulls everyone around
+Усыпляет всех видимых врагов
+
+#Scroll of Mindvision
+Свиток чтения мыслей
+
+#Allow you to see by enemies eyes
+Герой видит глазами врагов
+
+#Scroll of Alchemy
+Свиток алхимии
+
+#Make any metalic item golden
+Превращает любую металическую вещь в золотую
+
+#Scroll of Upgrade
+Свиток улучшения
+
+#Improves item
+Улучшает вещь
+
+#Scroll of Summon
+Своток призыва
+
+#Summons evil creature
+Призывает дикое существо
+
+#Scroll of Tower
+Свиток башни
+
+#Summons tower
+Строит башню
+
+#Bomb
+Бомба
+
+#Fire Bomb
+Зажигательная бомба
+
+#Shock Bomb
+Оглушающая бомба
+
+#Dynamite with a timer
+Динамит с таймером
+
+#Stair
+Лестница
+
+#Locked Stair
+Закрытая лестница
+
+#Heal Potion
+Сыворотка здоровья
+
+#Antidote Potion
+Противоядие
+
+#ANTIDOTE_DESC
+Снимает все плохие эффекты
+
+#Potion of Speed
+Сыворотка скорости
+
+#Potion of Invisibility
+Сыворотка невидимости
+
+#Paralytic Gas
+Парализующий газ
+
+#Fire Potion
+Зелье огня
+
+#Toxic Potion
+Токсичное зелье
+
+#Skull Key
+Ключ черепа
+
+#Fireflower seed
+Семя огнецвета
+
+#Toxicflower seed
+Семя токсицвета
+
+#Healgrass seed
+Семя здрав-травы
+
+#Paraligrass seed
+Семя паралич-травы
+
+#Poisongrass seed
+Семя яд-травы
+
+#Choose item for Gilding
+Выберите предмет для позолочения
+
+#Choose item to Improve
+Выберите предмет для улучшения
+
+#KnightsShield
+Рыцарский щит
+
+#SpikedShield
+Шипованный щит
+
+#LiteArmor
+Легкая броня
+
+#PlateArmor
+Латы
+
+#Knife
+Кинжал
+
+#bone
+Кость
+
+#improved
+эта вещь улучшена
+
+#Knuckles
+Кастет
+
+#Club
+Дубина
+
+#Hammer
+Молот
+
+#Mace
+Булава
+
+#Trident
+Трезубец
+
+#VikingsHelmet
+Шлем Викинга
+
+#of_HP
+Здоровья
+
+#of_speed
+Скорости
+
+#Precious Ring
+Драгоценное кольцо
+
+#Rare Ring
+Раритетное кольцо
+
+#Kings Ring
+Королевское кольцо
+
+#of_Fire
+Огня
+
+#chanceToFire
+$% шанс поджечь врага при атаке
+
+#of_Paralyze
+Обездвиживания
+
+#chanceToParalize
+$% шанс обездвижить врага при атаке
+
+#of_Poison
+Яда
+
+#chanceToPoison
+$% шанс отравить врага при атаке
+
+#sapphire
+Сапфир
+
+#of_defence
+Защиты
+
+#of_attack
+Атаки
+
+#Dew
+Роса
+
+#BloodsuckerBoss
+Королевская пиявка
+
+#Replay level
+Переиграть уровень (попытка %)
+
+#aspen
+Осина
+
+#pens_aspen
+Пенсильванская Осина
+
+#vapiricEffect
+Это оружие окружено Вампирической аурой
+
+#ScrolStoneDesc
+превращает всех видимых врагов в камень
+
+#Scroll of Stone
+Свиток камня
+
+#Hive
+Улей
+
+#Honey Potion
+Банка Меда
+
+#honey
+Мед
+
+#unlocked
+Открыто
+
+#knifeDesc
+быстрая атака
+
+#KnucklesDesc
+очень быстрая атака
+
+#money
+деньги
+
+#MoneySmall
+пригоршня монет
+
+#moneyBig
+куча монет
+
+#StoreTitle
+МАГАЗИН ГНОМА
+
+#shop
+Вход в магазин
+
+#Shop was burned
+Магазин сгорел
+
+#SUBMIT
+ОТПРАВИТЬ ОТЧЕТ
+
+#Report Error
+Сообщить об ошибке
+
+#submit_desc
+Опишите ошибку в этом поле. Игровые данные будут прикреплены к сообщению.
+
+#tanksForReport
+Спасибо за ваше сообщение!
+
+#buyFor
+Купить за % золотых
+
+#notEnoughtMoney
+Недостаточно денег. Стоимость % золотых.
+
+#Buying
+Покупка
+
+#Selling
+Продажа
+
+#sellFor
+Продать за % золотых
+
+#sellAllFor
+Продать все за % золотых
+
+#wasBroken
+сломался
+
+#broken
+Cломан
+
+#canBeBroken
+Может сломаться при ударе
+
+#onGround:
+предметы на земле:
+
+#PickUp
+Взять
+
+#dew
+Роса
+
+#angryShoper1
+Мой магазин!!!
+
+#angryShoper2
+Я тебя грохну!!!
+
+#becomeRusty
+заржавело
+
+#stone
+Камень
+
+#Thor
+Тор
+
+#ThorsHammerTake
+Молот Тора повредил вам руку
+
+#stunned
+оглушен
+
+#Thors Hammer
+Молот Тора
+
+#grayFur
+Серый Мех
+
+#WAS_BROKEN
+сломался!
+
+#HolyCross
+Сакральный Крест
+
+#HolyCrossD
+Воскрешает героя полсе смерти
+
+#BlindGuardian
+Слепой Страж
+
+#blindSay0
+Где ты?
+
+#blindSay1
+Покажись!
+
+#blindSay2
+Я тебя не вижу!
+
+#toxicFur
+Отравленный Мех
+
+#toxicCotton
+Отравленный Хлопок
+
+#GasMask
+Противогаз
+
+#noToxic
+Нейтрализует действие токсичного газа
+
+#noParalize
+Нейтрализует действие парализующего газа
+
+#speed up
+ускорение
+
+#debuff
+очищен
+
+#Fullscreen
+Полный экран
+
+#on
+Вкл.
+
+#off
+Выкл.
+
+#LATEST_ATTEMPT
+Последняя попытка!
+
+#ATTEMPT
+Попытка %1 из %2
+
+#GAME_OVER
+Игра Окончена
+
+#NOT_ENOUGHT_FREE_SPACE
+Недостаточно свободного места чтобы призвать существо.
+
+#NOT_FIREABLE_ARROUND
+Нет видимых, уязвимых для огня врагов.
+
+#NO_UENEMY_ARROUND
+Нет видимых врагов, на которых действие может иметь эффект.
+
+#NO_UENEMY_ONLEVEL
+Здесь нет ни одного врага, на которого действие может иметь эффект.
+
+#firstLevelName
+Мой Двор
+
+#Scrag
+Кощей
+
+#Egg
+Яйцо
+
+#Needle
+Иголка
+
+#RatMutant
+Крысолюд
+
+#ratsHearth
+Крысинное сердце
+
+#Eat
+Съесть
+
+#DoYouWantPassCage
+Вы хотите проскочить между прутьями решетки?
+
+#rooted
+связаны ноги
+
+#SCRAGS_SCEAM
+Нее-е-е-е-т-т-кх-кх-ххх!
+
+#RatKing
+Плвелитель Кладовой
+
+#OMGitsme
+Уф. Я нормлаьный.
+
+#pi pi pipi
+пи пи пипи
+
+#anotherRatsHearth
+Еще одно сердце
+
+#Locked Door
+Закрытая дверь
+
+#BOSS_ALERT
+БОС!!!
+
+#InheritChestLocked
+Сундук наследия пуст.
+
+#inheritanceChest
+Сундук наследия
+
+#chooseInherit
+Выберите предмет, который передадите по наследству.
+
+
+
+
+
+
+
+
+
+
+
